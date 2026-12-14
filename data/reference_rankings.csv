@@ -1,0 +1,11 @@
+method,A1,A2,A3,A4,source
+Ayyildiz (2022),3,4,1,2,Yang and Zhang (2025) Fig. 11
+Kirisci et al. (2022),4,3,1,2,Yang and Zhang (2025) Fig. 11
+Wang et al. (2023),3,4,2,1,Yang and Zhang (2025) Fig. 11
+Gul et al. (2021),3,4,2,1,Yang and Zhang (2025) Fig. 11
+Gao et al. (2024),4,1,3,2,Yang and Zhang (2025) Fig. 11
+Rong et al. (2022),4,3,2,1,Yang and Zhang (2025) Fig. 11
+Yue et al. (2024),2,4,1,3,Yang and Zhang (2025) Fig. 11
+Kakati et al. (2024),3,4,2,1,Yang and Zhang (2025) Fig. 11
+Yang and Zhang (2025),3,4,2,1,Official MATLAB baseline
+Proposed method,3,4,2,1,Official MATLAB baseline

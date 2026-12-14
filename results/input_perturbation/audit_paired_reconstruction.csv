@@ -1,0 +1,4 @@
+level,radius,planned,paired_strict_valid,top1_both,top1_proposed_only,top1_article_only,top1_neither,full_both,full_proposed_only,full_article_only,full_neither
+1,0.05,100,100,72,28,0,0,72,28,0,0
+2,0.1,100,100,60,40,0,0,59,40,1,0
+3,0.2,100,100,58,40,0,2,42,39,10,9

@@ -1,0 +1,2 @@
+scenario_count,embedding_error,max_archive_score_error,archive_rank_mismatches,archive_retention_mismatches,max_identity_residual,nonunique_ideal_count,full_non_strict_count,compressed_tie_count,compressed_undefined_count,full_baseline,compressed_baseline,quality_pass,matlab_version,release,code_sha256,elapsed_seconds
+12160,1.16573417585641e-15,2.66453525910038e-15,0,0,1.38777878078145e-16,0,0,0,0,A4>A3>A1>A2,A4>A3>A1>A2,1,23.2.0.2365128 (R2023b),2023b,f213ac93f02a2ed78aa4cb3023a4fc5de773c2ada3217d74609f4a43a808be77,13.1472698

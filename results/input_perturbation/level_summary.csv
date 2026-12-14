@@ -1,0 +1,7 @@
+level,radius,method,planned,strict_valid,tied,failed,retained_top1,retained_full,mean_kendall
+1,0.05,Dynamic_FF_CoCoSo,100,100,0,0,72,72,0.906666666666667
+1,0.05,SPC_OCA_Trajectory_TOPSIS,100,100,0,0,100,100,1
+2,0.1,Dynamic_FF_CoCoSo,100,100,0,0,60,60,0.866666666666667
+2,0.1,SPC_OCA_Trajectory_TOPSIS,100,100,0,0,100,99,0.996666666666667
+3,0.2,Dynamic_FF_CoCoSo,100,100,0,0,58,52,0.813333333333333
+3,0.2,SPC_OCA_Trajectory_TOPSIS,100,100,0,0,98,81,0.923333333333333
