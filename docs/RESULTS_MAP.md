@@ -12,7 +12,6 @@ Paths are relative to the repository root. Table and figure numbers follow the m
 | Table 6: Ideal distances and ranking | `results/decision/baseline_distance_108_cells.csv`; `results/decision/baseline_scores.csv` |
 | Table 7: Aggregation performance | `results/aggregation/external_comparison.csv` |
 | Table 8: Coordination variants | `results/aggregation/all_method_summary.csv`; `results/aggregation/all_cell_metrics.csv` |
-| Table 9: Method characteristics | Published methods and the proposed method; literature comparison |
 | Figures 1–4 | Method illustrations; no experimental data |
 | Figures 5–6: Aggregation and coordination | `results/aggregation/` |
 | Figure 7: Ranking comparison | `data/reference_rankings.csv`; published static rankings and MATLAB dynamic rankings |
